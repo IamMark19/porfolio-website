@@ -4,8 +4,7 @@ import {
   Chip, Box, Button, Stack, CssBaseline, IconButton, Divider
 } from '@mui/material';
 import {
-  Email, Phone, LocationOn, Code, BusinessCenter, School, 
-  Launch, Terminal, GitHub, LinkedIn, Language, Settings, TerminalOutlined
+  LocationOn, Terminal, GitHub, LinkedIn
 } from '@mui/icons-material';
 import { createTheme, ThemeProvider, alpha } from '@mui/material/styles';
 import { motion } from 'framer-motion';
@@ -77,51 +76,47 @@ const App = () => {
               </motion.div>
             </Grid>
 
-            {/* Technical Arsenal (Consolidated from Resume) */}
+            {/* Technical Arsenal */}
             <Grid item xs={12}>
               <Box sx={{ mt: 4, mb: 4, display: 'flex', alignItems: 'center' }}>
                 <Typography variant="h5">Technical Arsenal</Typography>
                 <Divider sx={{ flexGrow: 1, ml: 3, borderColor: alpha('#64ffda', 0.2) }} />
               </Box>
               <Grid container spacing={3}>
-                {/* Languages */}
                 <Grid item xs={12} sm={6} md={3}>
                   <Card sx={{ bgcolor: '#112240', height: '100%', border: '1px solid #233554' }}>
                     <CardContent>
-                      <Typography color="primary" variant="overline" sx={{ fontWeight: 'bold' }}>Languages [cite: 8]</Typography>
+                      <Typography color="primary" variant="overline" sx={{ fontWeight: 'bold' }}>Languages</Typography>
                       <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 1, mt: 2 }}>
                         {['PHP', 'JavaScript', 'HTML', 'CSS', 'Go', 'C#'].map(s => <Chip key={s} label={s} size="small" variant="outlined" />)}
                       </Box>
                     </CardContent>
                   </Card>
                 </Grid>
-                {/* Frameworks */}
                 <Grid item xs={12} sm={6} md={3}>
                   <Card sx={{ bgcolor: '#112240', height: '100%', border: '1px solid #233554' }}>
                     <CardContent>
-                      <Typography color="primary" variant="overline" sx={{ fontWeight: 'bold' }}>Frameworks [cite: 9]</Typography>
+                      <Typography color="primary" variant="overline" sx={{ fontWeight: 'bold' }}>Frameworks</Typography>
                       <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 1, mt: 2 }}>
                         {['Laravel', 'ReactJS', 'Spring Boot'].map(s => <Chip key={s} label={s} size="small" color="primary" />)}
                       </Box>
                     </CardContent>
                   </Card>
                 </Grid>
-                {/* Tools & DevOps */}
                 <Grid item xs={12} sm={6} md={4}>
                   <Card sx={{ bgcolor: '#112240', height: '100%', border: '1px solid #233554' }}>
                     <CardContent>
-                      <Typography color="primary" variant="overline" sx={{ fontWeight: 'bold' }}>Tools & Environment [cite: 10, 11]</Typography>
+                      <Typography color="primary" variant="overline" sx={{ fontWeight: 'bold' }}>Tools & Environment</Typography>
                       <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 1, mt: 2 }}>
                         {['Git', 'Postman', 'Vagrant', 'VirtualBox', 'Homestead', 'SourceTree', 'Heroku', 'VSCode', 'Selenium', 'Windows', 'macOS'].map(s => <Chip key={s} label={s} size="small" />)}
                       </Box>
                     </CardContent>
                   </Card>
                 </Grid>
-                {/* Systems & Support */}
                 <Grid item xs={12} sm={6} md={2}>
                   <Card sx={{ bgcolor: '#112240', height: '100%', border: '1px solid #233554' }}>
                     <CardContent>
-                      <Typography color="primary" variant="overline" sx={{ fontWeight: 'bold' }}>Expertise [cite: 5, 12]</Typography>
+                      <Typography color="primary" variant="overline" sx={{ fontWeight: 'bold' }}>Expertise</Typography>
                       <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 1, mt: 2 }}>
                         {['API Design', 'Debugging', 'OS Installation', 'System Support'].map(s => <Chip key={s} label={s} size="small" variant="outlined" />)}
                       </Box>
@@ -140,16 +135,15 @@ const App = () => {
               <Box sx={{ borderLeft: '2px solid #233554', pl: 4, py: 1 }}>
                 <Box sx={{ mb: 6, position: 'relative' }}>
                   <Box sx={{ position: 'absolute', left: '-41px', top: '5px', width: '12px', height: '12px', borderRadius: '50%', bgcolor: 'primary.main' }} />
-                  <Typography variant="h6">Software Developer @ Bounty Plus Inc. [cite: 15]</Typography>
+                  <Typography variant="h6">Software Developer @ Bounty Plus Inc.</Typography>
                   <Typography variant="caption" color="primary">Jan 2023 — Present</Typography>
                   <Typography variant="body2" sx={{ mt: 2, color: 'text.secondary', lineHeight: 1.7 }}>
-                    Designed and maintained the Bounty Oyster System (BOS)[cite: 16]. Developed features 
-                    using PHP, JavaScript, and REST APIs, leading both manual and automated testing initiatives[cite: 17, 20].
+                    Designed and maintained internal applications, including the Bounty Oyster System (BOS)[cite: 16]. Developed features using PHP, JavaScript, and REST APIs[cite: 17].
                   </Typography>
                 </Box>
                 <Box sx={{ position: 'relative' }}>
                   <Box sx={{ position: 'absolute', left: '-41px', top: '5px', width: '12px', height: '12px', borderRadius: '50%', bgcolor: '#233554' }} />
-                  <Typography variant="h6">Web Developer @ Hivelabs Technologies [cite: 23]</Typography>
+                  <Typography variant="h6">Web Developer @ Hivelabs Technologies</Typography>
                   <Typography variant="caption" color="primary">2020 — 2022</Typography>
                   <Typography variant="body2" sx={{ mt: 2, color: 'text.secondary', lineHeight: 1.7 }}>
                     Developed and deployed Delivery Apps and ROI Calculators using Go APIs[cite: 24].
@@ -168,7 +162,7 @@ const App = () => {
                 <CardContent>
                   <Typography variant="h6">Laguna University [cite: 33]</Typography>
                   <Typography color="primary" sx={{ fontFamily: 'monospace' }}>BS in Information Technology [cite: 34]</Typography>
-                  <Typography variant="body2" color="text.secondary" sx={{ mt: 1 }}>Class of 2018</Typography>
+                  <Typography variant="body2" color="text.secondary" sx={{ mt: 1 }}>2014-2018 [cite: 34]</Typography>
                 </CardContent>
               </Card>
             </Grid>
